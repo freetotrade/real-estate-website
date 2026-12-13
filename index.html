@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Mahoney | RE/MAX — Long Beach & Orange County Real Estate</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="#" class="logo">
+            <span class="logo-icon">⌂</span> Daniel Mahoney | RE/MAX
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#listings">Listings</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1>Find Your <span class="accent">Dream Home</span></h1>
+        <p>Luxury properties in Long Beach and Orange County, California. Explore our curated collection of exceptional coastal homes.</p>
+        <div class="search-bar">
+            <div class="search-field">
+                <label>Location</label>
+                <input type="text" placeholder="City, neighborhood, or ZIP">
+            </div>
+            <div class="search-field">
+                <label>Property Type</label>
+                <select>
+                    <option>All Types</option>
+                    <option>House</option>
+                    <option>Condo</option>
+                    <option>Townhouse</option>
+                    <option>Land</option>
+                </select>
+            </div>
+            <div class="search-field">
+                <label>Price Range</label>
+                <select>
+                    <option>Any Price</option>
+                    <option>$200k – $400k</option>
+                    <option>$400k – $600k</option>
+                    <option>$600k – $1M</option>
+                    <option>$1M+</option>
+                </select>
+            </div>
+            <button class="search-btn">Search</button>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats">
+    <div class="container">
+        <div class="stat-item">
+            <span class="stat-number" data-target="1200">0</span>+
+            <span class="stat-label">Properties Sold</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-target="850">0</span>+
+            <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-target="15">0</span>+
+            <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-target="50">0</span>+
+            <span class="stat-label">Expert Agents</span>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Listings -->
+<section class="listings" id="listings">
+    <div class="container">
+        <div class="section-header">
+            <h2>Featured Listings</h2>
+            <p>Handpicked properties across Long Beach & Orange County</p>
+        </div>
+        <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="sale">For Sale</button>
+            <button class="filter-btn" data-filter="rent">For Rent</button>
+            <button class="filter-btn" data-filter="new">New Build</button>
+        </div>
+        <div class="listings-grid">
+            <div class="listing-card" data-category="sale">
+                <div class="listing-image" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80')">
+                    <span class="listing-badge sale">For Sale</span>
+                    <button class="listing-favorite" aria-label="Save listing">♡</button>
+                </div>
+                <div class="listing-info">
+                    <div class="listing-price">$1,450,000</div>
+                    <h3 class="listing-title">Oceanfront Craftsman Bungalow</h3>
+                    <p class="listing-address">742 Ocean Blvd, Long Beach, CA 90802</p>
+                    <div class="listing-features">
+                        <span>4 Beds</span>
+                        <span>3 Baths</span>
+                        <span>2,800 sqft</span>
+                    </div>
+                </div>
+            </div>
+            <div class="listing-card" data-category="rent">
+                <div class="listing-image" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80')">
+                    <span class="listing-badge rent">For Rent</span>
+                    <button class="listing-favorite" aria-label="Save listing">♡</button>
+                </div>
+                <div class="listing-info">
+                    <div class="listing-price">$5,200<small>/mo</small></div>
+                    <h3 class="listing-title">Harbor View Luxury Penthouse</h3>
+                    <p class="listing-address">388 E Ocean Blvd, Long Beach, CA 90802</p>
+                    <div class="listing-features">
+                        <span>3 Beds</span>
+                        <span>2 Baths</span>
+                        <span>2,100 sqft</span>
+                    </div>
+                </div>
+            </div>
+            <div class="listing-card" data-category="sale">
+                <div class="listing-image" style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80')">
+                    <span class="listing-badge sale">For Sale</span>
+                    <button class="listing-favorite" aria-label="Save listing">♡</button>
+                </div>
+                <div class="listing-info">
+                    <div class="listing-price">$1,175,000</div>
+                    <h3 class="listing-title">Newport Heights Family Home</h3>
+                    <p class="listing-address">305 Cliff Dr, Newport Beach, CA 92663</p>
+                    <div class="listing-features">
+                        <span>5 Beds</span>
+                        <span>4 Baths</span>
+                        <span>3,600 sqft</span>
+                    </div>
+                </div>
+            </div>
+            <div class="listing-card" data-category="new">
+                <div class="listing-image" style="background-image: url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600&q=80')">
+                    <span class="listing-badge new">New Build</span>
+                    <button class="listing-favorite" aria-label="Save listing">♡</button>
+                </div>
+                <div class="listing-info">
+                    <div class="listing-price">$1,350,000</div>
+                    <h3 class="listing-title">Modern New Build in Irvine</h3>
+                    <p class="listing-address">88 Great Park Blvd, Irvine, CA 92618</p>
+                    <div class="listing-features">
+                        <span>4 Beds</span>
+                        <span>3.5 Baths</span>
+                        <span>3,200 sqft</span>
+                    </div>
+                </div>
+            </div>
+            <div class="listing-card" data-category="sale">
+                <div class="listing-image" style="background-image: url('https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80')">
+                    <span class="listing-badge sale">For Sale</span>
+                    <button class="listing-favorite" aria-label="Save listing">♡</button>
+                </div>
+                <div class="listing-info">
+                    <div class="listing-price">$2,850,000</div>
+                    <h3 class="listing-title">Laguna Beach Cliffside Estate</h3>
+                    <p class="listing-address">1500 Coast Hwy, Laguna Beach, CA 92651</p>
+                    <div class="listing-features">
+                        <span>6 Beds</span>
+                        <span>5 Baths</span>
+                        <span>5,400 sqft</span>
+                    </div>
+                </div>
+            </div>
+            <div class="listing-card" data-category="rent">
+                <div class="listing-image" style="background-image: url('https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=600&q=80')">
+                    <span class="listing-badge rent">For Rent</span>
+                    <button class="listing-favorite" aria-label="Save listing">♡</button>
+                </div>
+                <div class="listing-info">
+                    <div class="listing-price">$3,800<small>/mo</small></div>
+                    <h3 class="listing-title">Belmont Shore Beach Loft</h3>
+                    <p class="listing-address">5200 E 2nd St, Long Beach, CA 90803</p>
+                    <div class="listing-features">
+                        <span>2 Beds</span>
+                        <span>2 Baths</span>
+                        <span>1,400 sqft</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="listings-cta">
+            <a href="#" class="btn btn-outline">View All Listings</a>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+    <div class="container about-grid">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80" alt="Real estate agent with clients">
+            <div class="about-badge">
+                <span class="about-badge-number">15+</span>
+                <span>Years of Excellence</span>
+            </div>
+        </div>
+        <div class="about-content">
+            <h2>Why Choose <span class="accent">Daniel Mahoney</span></h2>
+            <p>Serving Long Beach and Orange County for over 15 years, we combine deep local market expertise with a personalized approach. Every client receives dedicated attention, ensuring your Southern California real estate journey is seamless from start to finish.</p>
+            <div class="about-features">
+                <div class="about-feature">
+                    <div class="feature-icon">🏠</div>
+                    <div>
+                        <h4>Curated Listings</h4>
+                        <p>Every property in our portfolio is personally vetted by our team.</p>
+                    </div>
+                </div>
+                <div class="about-feature">
+                    <div class="feature-icon">🤝</div>
+                    <div>
+                        <h4>Trusted Advisors</h4>
+                        <p>Our agents act as partners, not salespeople, guiding you every step.</p>
+                    </div>
+                </div>
+                <div class="about-feature">
+                    <div class="feature-icon">📊</div>
+                    <div>
+                        <h4>Market Insights</h4>
+                        <p>Data-driven pricing strategies to get you the best deal possible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="services" id="services">
+    <div class="container">
+        <div class="section-header">
+            <h2>Our Services</h2>
+            <p>Comprehensive real estate solutions for every need</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🏡</div>
+                <h3>Buy a Home</h3>
+                <p>Browse listings across Long Beach, Newport Beach, Irvine, Laguna Beach, and all of Orange County.</p>
+                <a href="#" class="service-link">Learn More →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">💰</div>
+                <h3>Sell Your Property</h3>
+                <p>Get top dollar for your home with our proven marketing strategies and expert pricing.</p>
+                <a href="#" class="service-link">Learn More →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔑</div>
+                <h3>Rent a Property</h3>
+                <p>Discover premium rentals in Belmont Shore, downtown Long Beach, Huntington Beach, and beyond.</p>
+                <a href="#" class="service-link">Learn More →</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📋</div>
+                <h3>Property Management</h3>
+                <p>Full-service property management so you can enjoy passive income worry-free.</p>
+                <a href="#" class="service-link">Learn More →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials" id="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <h2>What Our Clients Say</h2>
+            <p>Real stories from real homeowners</p>
+        </div>
+        <div class="testimonial-slider">
+            <div class="testimonial-card active">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Daniel made buying our first home an absolute breeze. Their team was incredibly patient and knowledgeable. We found our dream home in just three weeks!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">JM</div>
+                    <div>
+                        <strong>James & Maria T.</strong>
+                        <span>First-Time Buyers</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"We sold our property 15% above asking price thanks to their incredible marketing strategy. The entire process was smooth, professional, and stress-free."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">SK</div>
+                    <div>
+                        <strong>Sarah K.</strong>
+                        <span>Home Seller</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"As an investor, I need an agent who understands numbers. Daniel consistently finds me properties with excellent ROI. He's my go-to real estate professional."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">DP</div>
+                    <div>
+                        <strong>David P.</strong>
+                        <span>Real Estate Investor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="testimonial-dots">
+            <button class="dot active" data-index="0" aria-label="Testimonial 1"></button>
+            <button class="dot" data-index="1" aria-label="Testimonial 2"></button>
+            <button class="dot" data-index="2" aria-label="Testimonial 3"></button>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <h2>Ready to Find Your Perfect Home?</h2>
+        <p>Let our experts guide you through every step of the journey.</p>
+        <div class="cta-buttons">
+            <a href="#contact" class="btn btn-primary">Get Started</a>
+            <a href="tel:+18083499647" class="btn btn-outline-light">Call (808) 349-9647</a>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+    <div class="container contact-grid">
+        <div class="contact-info">
+            <h2>Get in Touch</h2>
+            <p>Have a question or ready to start your real estate journey? Reach out — we'd love to hear from you.</p>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <div>
+                        <strong>Visit Us</strong>
+                        <p>5199 E Pacific Coast Highway<br>Long Beach, CA 90804</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <div>
+                        <strong>Call Us</strong>
+                        <p>(808) 349-9647</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <div>
+                        <strong>Email Us</strong>
+                        <p>daniel.mahoney@remax.net</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🕐</span>
+                    <div>
+                        <strong>Office Hours</strong>
+                        <p>Mon – Fri: 9AM – 6PM<br>Sat & Sun: By Appointment Only</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="firstName">First Name</label>
+                    <input type="text" id="firstName" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Last Name</label>
+                    <input type="text" id="lastName" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone">
+            </div>
+            <div class="form-group">
+                <label for="interest">I'm Interested In</label>
+                <select id="interest">
+                    <option>Buying a Home</option>
+                    <option>Selling a Home</option>
+                    <option>Renting</option>
+                    <option>Property Management</option>
+                    <option>General Inquiry</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="Tell us about what you're looking for..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo"><span class="logo-icon">⌂</span> Daniel Mahoney | RE/MAX</a>
+                <p>Your trusted real estate professional in Long Beach & Orange County. Helping you find not just a house, but a home.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Instagram">in</a>
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="LinkedIn">Li</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#listings">Browse Listings</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Mortgage Calculator</a></li>
+                    <li><a href="#">Buying Guide</a></li>
+                    <li><a href="#">Selling Tips</a></li>
+                    <li><a href="#">Market Reports</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Fair Housing</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Daniel Mahoney | RE/MAX. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
